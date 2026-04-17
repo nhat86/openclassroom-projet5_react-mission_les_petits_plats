@@ -1,0 +1,97 @@
+.page {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  background: #f6f7f9;
+}
+.titre2{
+  color: rgba(122, 122, 122, 1);
+  text-transform: uppercase;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: var(--font-manrope), Arial, sans-serif;
+}
+.container {
+  background: white;
+  padding: 50px;
+  display: flex;
+  justify-content: space-between;
+  gap:50px;
+  max-width:1400px;
+  margin:auto;
+}
+.hero {
+  height: 128px;
+  background: url("/images/hero.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 28px;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  z-index: 2;
+}
+
+
+
+/* IMAGE */
+.imageWrapper, .content{
+  width:45%;
+}
+.imageWrapper img {
+  width: 600px;
+  height: 700px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.time {
+  background: #ffd66b;
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+/* INGREDIENTS */
+.ingredients {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.unit{
+  color: rgba(122, 122, 122, 1);
+  font-size:16px;
+  font-weight:400;
+}
+/* DESCRIPTION */
+.description {
+  line-height: 1.6;
+}
