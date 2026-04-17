@@ -1,0 +1,78 @@
+.hero {
+  height: 667px;
+  background: url("/images/hero.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 28px;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  z-index: 2;
+}
+
+.hero_content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  padding: 0 16px;
+}
+
+.hero_content h1 {
+  font-size: 44px;
+  font-weight: 400;
+  color: rgba(255, 209, 91, 1);
+  text-transform: uppercase;
+  line-height: 1.3;
+  letter-spacing: 0.03em;
+}
+
+.search {
+  margin-top: 24px;
+  display: flex;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 90vw;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.search input {
+  flex: 1;
+  padding: 14px 18px;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.search button {
+  border: solid;
+  border-radius: 10px;
+  background: black;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  width:50px;
+  height:50px;
+}
+
+.search button:hover {
+  background: #e0a000;
+}
