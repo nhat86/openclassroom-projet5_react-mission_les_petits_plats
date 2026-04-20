@@ -9,14 +9,14 @@ function Dropdown({ placeholder, options, selected, onSelect, isOpen, onToggle, 
 
   // Fermer si clic dehors
   useEffect(() => {
-  const handler = (e) => {
-    if (!ref.current?.contains(e.target)) onClose();
-  };
+    const handler = (e) => {
+      if (!ref.current?.contains(e.target)) onClose();
+    };
 
-  if (isOpen) document.addEventListener("mousedown", handler);
+    if (isOpen) document.addEventListener("mousedown", handler);
 
-  return () => document.removeEventListener("mousedown", handler);
-}, [isOpen, onClose]);
+    return () => document.removeEventListener("mousedown", handler);
+  }, [isOpen, onClose]);
 
   const filtered = options.filter((o) =>
     o.toLowerCase().includes(search.toLowerCase())
@@ -87,7 +87,7 @@ export default function Filters({
     selectedIngredient && { label: selectedIngredient, clear: () => setSelectedIngredient("") },
     selectedAppliance  && { label: selectedAppliance,  clear: () => setSelectedAppliance("") },
     selectedUstensil   && { label: selectedUstensil,   clear: () => setSelectedUstensil("") },
-  ].filter(Boolean);
+  ].filter(Boolean);//supprime toutes les valeurs “falsy” : false, null, undefined,0,"", etc.
 
   return (
     <div className={styles.wrapper}>

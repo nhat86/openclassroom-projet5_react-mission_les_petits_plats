@@ -25,14 +25,14 @@ export default function HomePage() {
     return () => clearTimeout(timer);
   }, [query]);
 
-  // normalisation
+  // normalisation: normalize("NFD") → sépare accents (é → e + accent)
   const normalize = (text) =>
     text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
   const q = normalize(debouncedQuery.trim());
   const filteredRecipes = useMemo(() => {
     return recipes.filter((recipe) => {
-      // 🔎 SEARCH
+      //  SEARCH
       const matchesSearch =
         q.length < 3 ||
         (() => {
