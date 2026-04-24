@@ -4,8 +4,8 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Footer from "../../../components/Footer/Footer";
-export default async function RecipeDetailPage({ params }) {
-  const { slug } = await params;
+export default function RecipeDetailPage({ params }) {
+  const { slug } = params;
 
   const recipe = recipes.find((r) => r.slug === slug);
 
